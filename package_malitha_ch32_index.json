@@ -1,0 +1,41 @@
+{
+  "packages": [
+    {
+      "name": "malitha_ch32",
+      "maintainer": "malithamadusankasadaruwan-source",
+      "websiteURL": "https://github.com/malithamadusankasadaruwan-source/CH32v003-boards",
+      "email": "",
+      "help": {
+        "online": "https://github.com/malithamadusankasadaruwan-source/CH32v003-boards"
+      },
+      "platforms": [
+        {
+          "name": "CH32V003 Package Boards",
+          "architecture": "ch32v",
+          "version": "1.0.0",
+          "category": "Contributed",
+          "url": "https://github.com/malithamadusankasadaruwan-source/CH32v003-boards/releases/download/v1.0.0/ch32v003-board-package-1.0.0.zip",
+          "archiveFileName": "ch32v003-board-package-1.0.0.zip",
+          "checksum": "SHA-256:3CB6E3EECE5CF451547A4F502DFDC327FEC5CFA89D0E689E4CF80CFAB3FA7A42",
+          "size": "1131",
+          "boards": [
+            {
+              "name": "CH32V003F4P6"
+            },
+            {
+              "name": "CH32V003F4U6"
+            },
+            {
+              "name": "CH32V003A4M6"
+            },
+            {
+              "name": "CH32V003J4M6"
+            }
+          ],
+          "toolsDependencies": []
+        }
+      ],
+      "tools": []
+    }
+  ]
+}
